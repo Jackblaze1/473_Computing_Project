@@ -1,0 +1,11 @@
+transformers==4.57.1
+datasets==4.2.0
+scikit-learn
+pandas
+matplotlib
+nltk
+captum
+requests
+sentence-transformers
+jupyter
+nbconvert
