@@ -1,0 +1,4 @@
+Split,Total,Non-hate,Hate,Hate Percentage
+Train,9000,5217,3783,42.03
+Validation,1000,573,427,42.7
+Test,2970,1718,1252,42.15

@@ -1,0 +1,4 @@
+Experiment,Model,Seed,Weighted Loss,Oversampling,Accuracy,Macro Precision,Macro Recall,Macro F1,Augmented Examples Added
+HateBERT Weighted Loss + Synonym Augmentation,GroNLP/hateBERT,42,True,False,0.5343434343434343,0.6889892250017684,0.5931640922835454,0.49416963421811255,934
+HateBERT Weighted Loss + Synonym Augmentation,GroNLP/hateBERT,123,True,False,0.5323232323232323,0.6791546063446426,0.5904429513476923,0.49321982365460626,942
+HateBERT Weighted Loss + Synonym Augmentation,GroNLP/hateBERT,999,True,False,0.5616161616161616,0.7054778505229147,0.6168463403839073,0.5310717390123323,937
