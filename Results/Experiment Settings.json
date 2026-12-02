@@ -1,0 +1,15 @@
+{
+  "Seeds": [
+    42,
+    123,
+    999
+  ],
+  "Epochs": 2,
+  "Training Batch Size": 32,
+  "Evaluation Batch Size": 64,
+  "Learning Rate": 2e-05,
+  "Weight Decay": 0.01,
+  "Maximum Sequence Length": 96,
+  "BERT Model": "bert-base-uncased",
+  "HateBERT Model": "GroNLP/hateBERT"
+}
